@@ -1,10 +1,8 @@
-# Valentine 💘 (version 2)
+# Valentine 💘
 
-A reversed prank on the classic "Will you be my Valentine?" page. The **No** button chases the mouse, and every press of **Yes** gets a cheeky reply ("Are you sure? 😅", "Think again 😂", ...) while No grows. After a few presses, Yes disappears and No is the only choice left, leading to the "Correct Choice 😌" page.
+A prank on the classic "Will you be my Valentine?" page. The **No** button chases the mouse, and every press of **Yes** gets a cheeky reply ("Are you sure? 😅", "Think again 😂", ...) while No grows. After a few presses, Yes disappears and No is the only choice left, leading to the "Correct Choice 😌" page.
 
-**Live page:** https://azmanirshad.github.io/valentine_new/
-
-The first, sweeter version is in [valentine](https://github.com/Azmanirshad/valentine).
+**Live page:** https://azmanirshad.github.io/valentine/
 
 ## Files
 - `index.html`: the question and the two buttons
